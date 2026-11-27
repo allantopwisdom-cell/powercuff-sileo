@@ -1,0 +1,20 @@
+Package: com.powercuff.roothide
+Name: Powercuff Fixed (Experimental)
+Section: Tweaks
+Priority: optional
+Maintainer: Powercuff local maintenance
+Author: Powercuff local maintenance (independent implementation; references credited in NOTICE)
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
+Conflicts: com.rpetrich.powercuff, com.baldaran.powercuff-r3vamp, com.hk.powercuff, com.qms.powercuff, byg.iosios.net.powercuff, com.dao.powercuff.ccmodule, com.wxhbts.powercuff.roothide, com.minis.powercuff-baldaran-trusted, com.minis.powercuff-r3vamp-roothide, com.minis.powercuff-r3vamp-trusted
+Replaces: com.dao.powercuff.ccmodule, com.wxhbts.powercuff.roothide
+Description: Experimental iOS 16 RootHide thermal simulation with bounded sessions and best-effort off recovery. Userspace restart required. No hardware or IPC-authentication claims.
+Architecture: iphoneos-arm64e
+Version: 1.3.5~source1
+Installed-Size: 228
+Filename: ./pool/main/c/com.powercuff.roothide/com.powercuff.roothide_1.3.5~source1_iphoneos-arm64e.deb
+Size: 17580
+MD5sum: 0c6fb2ce995cf233b8fe487fa7e676b8
+SHA1: 513b9c31fa8010cd63554a3c4d57d1b442efefdd
+SHA256: 4ba110832f7f6fc6e87f34d95708aeacee3d5e4d484c32468c0879571597758d
+SHA512: a7069a5379993072b532cd560921f3348d6d61ac42fb01d8a61ff9f33dbb87dc60fab784ecab271de1672a2eb37ede654fcb1b3b885c8025ba2b635624debf59
+

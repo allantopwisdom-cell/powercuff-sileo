@@ -1,0 +1,29 @@
+Architectures: iphoneos-arm64e
+Codename: ios
+Components: main
+Date: Fri, 27 Nov 2026 21:05:29 +0000
+Description: Experimental Powercuff Fixed package repository
+Label: Powercuff Fixed
+Origin: allantopwisdom-cell
+Suite: stable
+Version: 1
+MD5Sum:
+ 107701df75ea4f76eac0b8774554c60f       1360 Packages
+ 167022c255caf044f1a7cf1bcca12222        756 Packages.gz
+ 9166d289dcf504f8f115a709cc69c977        819 Packages.bz2
+ ebf0832b297226e3e6ef54ee9c3cb3ff        816 Packages.xz
+SHA1:
+ 999651c0a31ba260e6d47338701d8bd589a51eab       1360 Packages
+ 494055f44c8fe28832072aab5635c25046f6eefa        756 Packages.gz
+ 0cff8902eed227ea4149956e3b316405175a3a73        819 Packages.bz2
+ f3f24f4cab20f55d00560ea6dae129f02adbfe07        816 Packages.xz
+SHA256:
+ 9ed8300c01a896e6260b58e01d3c241820b944fd693746d761e4f18afd228eef       1360 Packages
+ 9562aed2b05d361ca36bd4b19d3ade48416a3c2e6ee8bace3868906ca71d10be        756 Packages.gz
+ dfeb478c4f69795a206f081b783861bf36fa9a753fd8256921dae60f43ccef98        819 Packages.bz2
+ 228a2d5fb12c527ad6152bce90c99bff93c6e7b1138a87ca36e806a2fac5aa4b        816 Packages.xz
+SHA512:
+ f38e82a208a1cf4fac2f2644a390714e27259f806d67bbeea9ea6e8e8fd5e61b5af93977d0dd1d5f8af489ad26f431e58dfd84c1f8e359660e8c44571d432d5e       1360 Packages
+ 13be1470bb1eeb82d0a9c91c7a68aae365eefbe85167794fb8b29c759b97a21b2f101eaaffcea3cd0918a4ecab5b2e433b6a07642eb2f2ca76bb9ff2610b5dac        756 Packages.gz
+ f96d3ea2f4b1f41e36f42334c99ba1e6cd52a037ad26933c92941d2c161148f5983b477c2762de25c464ad21d61d15923cccca6e0f0933634955b75830c90880        819 Packages.bz2
+ 2589f54b0cb509c57675c1e49fddb83c6c0a937c35b6c246ef886d49501e0257c6d4463ff318f38e62a3c97dcdcfb55e731d584ddea4d22e3a91d3c6e816b069        816 Packages.xz
